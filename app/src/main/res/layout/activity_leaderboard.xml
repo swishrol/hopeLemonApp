@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C08F44">
+
+    <ImageView
+        android:id="@+id/leaderboardImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:contentDescription="Leaderboard page"
+        android:scaleType="fitCenter"
+        android:src="@drawable/leaderboard_page" />
+
+</FrameLayout>

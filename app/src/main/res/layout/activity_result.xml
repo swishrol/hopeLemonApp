@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#AEB895"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="#8A6A5E" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/finalScoreText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total score: 0/10"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#111111"
+            android:gravity="center"
+            android:layout_marginTop="60dp" />
+
+        <TextView
+            android:id="@+id/badgeText"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:text="Badge"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:background="#58662E"
+            android:layout_marginTop="35dp" />
+
+        <TextView
+            android:id="@+id/messageText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You’re awarded with a badge!"
+            android:textSize="20sp"
+            android:textColor="#111111"
+            android:gravity="center"
+            android:layout_marginTop="25dp" />
+
+        <Button
+            android:id="@+id/homeButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Back to Home"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#58662E"
+            android:layout_marginTop="40dp" />
+
+    </LinearLayout>
+</LinearLayout>
